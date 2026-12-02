@@ -1,2 +1,2 @@
-Linha alterada na Teste1
+Linha alterada na Teste1 e no Teste2
 Segunda linha adicionada no PC
