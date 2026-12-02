@@ -1,2 +1,2 @@
-Linha comum: versão inicial
+Linha alterada na Teste1
 Segunda linha adicionada no PC
